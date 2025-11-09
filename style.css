@@ -306,6 +306,8 @@ nav {
 
 .about-image {
   max-width: 400px;
+  box-shadow: 0px 0px 25px 0px yellow;
+
 }
 
 .about-text strong {
@@ -737,6 +739,8 @@ nav {
 .animated-card {
   transform-style: preserve-3d;
   transition: all 0.3s ease;
+  border: 2px solid yellow;
+      box-shadow: 0px 0px 25px 0px yellow;
 }
 
 .animated-card:hover {
